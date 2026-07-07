@@ -82,7 +82,8 @@ cookbook/08_learning/
 ├── 07_patterns/            # Real-world patterns
 │   ├── personal_assistant.py
 │   ├── research_assistant.py
-│   └── support_agent.py
+│   ├── support_agent.py
+│   └── compliance_agent.py
 │
 ├── 08_custom_stores/       # Build your own learning store
 │   ├── 01_minimal_custom_store.py
