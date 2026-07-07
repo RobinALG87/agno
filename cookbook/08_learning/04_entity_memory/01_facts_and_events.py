@@ -9,7 +9,7 @@ Entity Memory stores knowledge about external entities:
 
 AGENTIC mode gives the agent tools to create/update entities.
 
-Compare with: 04_always_extraction.py for automatic extraction.
+Compare with: 01_basics/5a_entity_memory_always.py for automatic extraction.
 See also: 01_basics/5a_entity_memory_always.py for the basics.
 """
 
