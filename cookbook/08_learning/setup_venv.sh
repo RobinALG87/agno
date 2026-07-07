@@ -4,8 +4,8 @@
 #
 #    Learning Machines Environment Setup
 #
-#    Usage: ./cookbook/08_learning/venv_setup.sh
-#    Run:   python cookbook/08_learning/01_basics/1_user_profile_always.py
+#    Usage: ./cookbook/08_learning/setup_venv.sh
+#    Run:   python cookbook/08_learning/01_basics/1a_user_profile_always.py
 #
 ############################################################################
 
@@ -59,8 +59,8 @@ uv venv ${VENV_DIR} --python 3.12 --quiet
 
 echo ""
 echo -e "    ${DIM}Installing requirements...${NC}"
-echo -e "    ${DIM}> VIRTUAL_ENV=${VENV_DIR} uv uv pip install -r ${REQUIREMENTS_FILE}${NC}"
-VIRTUAL_ENV=${VENV_DIR} uv uv pip install -r ${REQUIREMENTS_FILE} --quiet
+echo -e "    ${DIM}> VIRTUAL_ENV=${VENV_DIR} uv pip install -r ${REQUIREMENTS_FILE}${NC}"
+VIRTUAL_ENV=${VENV_DIR} uv pip install -r ${REQUIREMENTS_FILE} --quiet
 
 # Copy activation command to clipboard
 ACTIVATE_CMD="source .venvs/learning/bin/activate"
@@ -70,7 +70,7 @@ echo ""
 echo -e "    ${BOLD}Done.${NC}"
 echo ""
 echo -e "    ${DIM}Activate:${NC}  ${ACTIVATE_CMD}"
-echo -e "    ${DIM}Run:${NC}       python cookbook/08_learning/01_basics/1_user_profile_always.py"
+echo -e "    ${DIM}Run:${NC}       python cookbook/08_learning/01_basics/1a_user_profile_always.py"
 echo ""
 echo -e "    ${DIM}(Activation command copied to clipboard. Just paste and hit enter.)${NC}"
 echo ""
