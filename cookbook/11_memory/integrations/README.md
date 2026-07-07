@@ -6,6 +6,7 @@ Examples for connecting Agno agents to external memory services.
 
 - [`mem0_integration.py`](./mem0_integration.py): Uses Mem0 as an external memory service.
 - [`memori_integration.py`](./memori_integration.py): Uses Memori for conversation memory.
+- [`dakera_integration.py`](./dakera_integration.py): Uses Dakera for self-hosted cross-session memory.
 - [`zep_integration.py`](./zep_integration.py): Uses Zep tools for memory context retrieval.
 
 ## Run

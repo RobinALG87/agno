@@ -5,6 +5,7 @@ This section demonstrates how Agno agents persist and use user memories across r
 ## Directory Layout
 
 - `01_agent_with_memory.py` to `08_memory_tools.py`: Core memory patterns with agents.
+- `integrations/`: External memory service integrations.
 - `memory_manager/`: Direct `MemoryManager` API examples using PostgreSQL.
 - `optimize_memories/`: Memory optimization strategy examples.
 
